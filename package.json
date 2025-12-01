@@ -1,0 +1,24 @@
+{
+  "name": "tier",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "convert": "node json-converter.js",
+    "db": "node merge-json.js && json-server --watch json-server/db.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "vite": "^5.3.4"
+  },
+  "dependencies": {
+    "images-scraper": "^6.4.6",
+    "json-server": "^1.0.0-beta.1",
+    "nanoid": "^5.1.5",
+    "openai": "^4.57.0",
+    "puppeteer": "^23.2.1"
+  }
+}

@@ -1,0 +1,87 @@
+.config__container {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 100%;
+}
+
+.control {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem 0;
+    width: 1100px;
+}
+
+.control__row {
+    align-items: end;
+    justify-content: end;
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+}
+
+.control__button {
+    align-items: center;
+    background: #141414;
+    border: 1px solid #DEF;
+    border-radius:5px;
+    color: #EAE8E9;
+    cursor: pointer;
+    display: flex;
+    font-weight: bold;
+    justify-content: center;
+    height: 40px;
+    padding: 10px;
+    max-width: 200px;
+    width: 100%;
+    transition: ease-in 0.2s;
+
+    &:hover {
+        background: #343434;
+        border: 1px solid #EFF;
+    }
+
+    &:active {
+        background: #141414;
+
+    }
+}
+
+
+
+.config__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 1100px;
+}
+
+.config__img:has(img:not([src])),
+.config__img:has(img[src=""]) {
+  visibility: hidden;
+}
+
+.config__el {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    align-items: center;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    overflow: hidden;
+    width: 123px;
+    padding: 4px;
+    border: 1px solid rgb(57, 68, 78);
+    background: #3b3b3b;
+}
+
+.el__div-wrapper {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+

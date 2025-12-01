@@ -1,0 +1,72 @@
+.elements-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+  
+}
+
+.element-wrapper {
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 80px;
+    height: 80px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border ease-in 0.1s;
+}
+
+.element-wrapper--active {
+
+    transition: border ease-in 0.1s;
+    position: relative;
+}
+
+.element-wrapper--active::after {
+    content: "\2713";
+    color: rgb(2, 172, 44);
+    display: flex;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: absolute;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    font-weight: 800;
+}
+
+
+.element-wrapper:hover, .element-wrapper:focus, .element-wrapper:active {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+.element-wrapper--active, .element-wrapper--active:hover, .element-wrapper--active:focus, .element-wrapper--active:active {
+    border: 4px solid rgb(2, 172, 44);;
+}
+.element-wrapper--active .element-img ,.element-wrapper--active:hover .element-img, .element-wrapper--active:focus .element-img, .element-wrapper--active:active .element-img {
+    filter: brightness(40%);
+}
+
+.element-img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.dragging {
+    visibility: hidden;
+}
+
+.element-wrapper-pointer {
+    pointer-events:none;
+}
+
+.placeholder {
+    background: rgba(44, 44, 44, 0.34);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2.9px);
+    -webkit-backdrop-filter: blur(2.9px);
+    border: 2px solid rgba(44, 44, 44, 0.12);
+    pointer-events:none;
+}
+
